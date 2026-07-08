@@ -1,0 +1,53 @@
+-- Seed data for divination_methods (10 genres x 4 languages)
+
+insert into divination_methods (code, language, name, description, suitable_for, required_inputs, beginner_guide) values
+('western_astrology', 'ja', '西洋占星術', '生まれた瞬間の惑星配置から、性格傾向や人生のテーマを読み解く占術です。', '性格分析、恋愛傾向、年間運勢、相性診断', '生年月日、できれば出生時刻・出生地', '出生時刻が分からなくても、生年月日だけである程度の傾向は読み解けます。まずは太陽星座からの性格分析から始めるのがおすすめです。'),
+('tarot', 'ja', 'タロットカード', '78枚のカードを使い、今の状況や近い未来のヒントを読み解く占術です。', '恋愛の行方、決断のタイミング、相手の気持ち', '相談内容・知りたいテーマ（生年月日は不要な場合が多い）', 'カード1枚だけを引く「ワンオラクル」から始めると、初心者でも扱いやすいです。断定せず、気づきのきっかけとして伝えましょう。'),
+('eastern_astrology', 'ja', '東洋占星術', '干支や五行など東洋の思想体系をもとに、運気の流れを読み解く占術です。', '総合運、年運、人間関係の巡り合わせ', '生年月日（生まれた年・月・日）', '干支や五行の意味を辞典で調べながら進めると、説得力のある鑑定文が作りやすくなります。'),
+('four_pillars', 'ja', '四柱推命', '生年月日時を4つの柱に分解し、命式から性格・運勢を詳細に読み解く占術です。', '総合運、仕事運、結婚のタイミング', '生年月日時（できるだけ正確な時刻）', '命式の作成には専用ツールを使うと安心です。まずは五行のバランスから性格傾向を伝える練習をしましょう。'),
+('feng_shui', 'ja', '風水', '住まいや環境のエネルギーの流れを整えることで運気を高めるという考え方です。', '住環境の相談、模様替えのタイミング、方位の悩み', '相談内容、可能であれば間取りや方位の情報', '「絶対にこうすべき」ではなく「整えるとより良い流れが期待できます」という伝え方を心がけましょう。'),
+('numerology', 'ja', '数秘術', '生年月日や名前から導かれる数字をもとに、性格や運命の傾向を読み解く占術です。', '性格分析、相性診断、人生の転機', '生年月日、氏名（任意）', '計算方法さえ覚えれば誰でも扱いやすい占術です。数字の意味を辞典で確認しながら進めましょう。'),
+('nine_star_ki', 'ja', '九星気学', '生まれた年月から9つの星に当てはめ、方位や時期の運気を読み解く占術です。', '引っ越しのタイミング、方位の吉凶、年運', '生年月日', '「今この方位・時期はどんな傾向があるか」という切り口で伝えると、お客様に分かりやすい鑑定文になります。'),
+('name_reading', 'ja', '姓名判断', '名前の画数から、性格や運勢の傾向を読み解く占術です。', '改名・命名の相談、性格分析', '氏名（フルネーム）', '画数の数え方にはいくつかの流派があるため、一つの方法に沿って一貫して鑑定すると安心です。'),
+('shuku_astrology', 'ja', '宿曜占星術', '生まれた日の月の位置（宿）をもとに、相性や運命的なつながりを読み解く占術です。', '相性診断、人間関係の相性、恋愛・結婚の相談', '生年月日', '宿の組み合わせによる相性パターンを一覧化しておくと、鑑定がスムーズになります。'),
+('oracle_card', 'ja', 'オラクルカード', '天使や自然などをモチーフにしたカードから、優しいメッセージを受け取る占術です。', '心のケア、日々の気づき、前向きなメッセージ', '相談内容（生年月日は不要な場合が多い）', 'タロットよりも柔らかい表現が多く、初心者でも扱いやすいカードです。安心感のある言葉選びを意識しましょう。')
+on conflict do nothing;
+
+insert into divination_methods (code, language, name, description, suitable_for, required_inputs, beginner_guide) values
+('western_astrology', 'vi', 'Chiêm tinh học phương Tây', 'Luận giải tính cách và chủ đề cuộc đời dựa trên vị trí các hành tinh tại thời điểm sinh.', 'Phân tích tính cách, xu hướng tình duyên, vận niên, xem hợp tuổi', 'Ngày sinh, tốt nhất có giờ sinh và nơi sinh', 'Dù không biết giờ sinh chính xác, vẫn có thể luận giải xu hướng cơ bản từ ngày sinh. Nên bắt đầu từ phân tích tính cách theo cung mặt trời.'),
+('tarot', 'vi', 'Bài Tarot', 'Sử dụng 78 lá bài để đọc gợi ý về tình huống hiện tại và tương lai gần.', 'Diễn biến tình duyên, thời điểm quyết định, cảm xúc đối phương', 'Nội dung muốn hỏi (thường không cần ngày sinh)', 'Nên bắt đầu với cách rút 1 lá bài đơn giản. Tránh khẳng định tuyệt đối, hãy truyền đạt như một gợi ý nhận thức.'),
+('eastern_astrology', 'vi', 'Chiêm tinh học phương Đông', 'Luận giải dòng chảy vận mệnh dựa trên can chi và ngũ hành theo triết lý phương Đông.', 'Vận mệnh tổng quát, vận niên, duyên phận trong các mối quan hệ', 'Ngày, tháng, năm sinh', 'Nên tra cứu ý nghĩa can chi và ngũ hành trong từ điển khi luận giải để bài viết thuyết phục hơn.'),
+('four_pillars', 'vi', 'Tứ trụ mệnh lý', 'Phân tích chi tiết tính cách và vận mệnh từ 4 trụ dựa trên ngày giờ sinh.', 'Vận mệnh tổng quát, sự nghiệp, thời điểm kết hôn', 'Ngày giờ sinh (càng chính xác càng tốt)', 'Nên dùng công cụ chuyên dụng để lập mệnh bàn. Hãy bắt đầu luyện tập từ việc luận tính cách theo cân bằng ngũ hành.'),
+('feng_shui', 'vi', 'Phong thủy', 'Quan niệm cải thiện vận khí bằng cách điều chỉnh dòng năng lượng của nơi ở và môi trường sống.', 'Tư vấn không gian sống, thời điểm sắp xếp lại nhà cửa, hướng nhà', 'Nội dung tư vấn, nếu có thể là sơ đồ nhà hoặc hướng nhà', 'Thay vì nói "bắt buộc phải làm vậy", hãy nói "sắp xếp lại có thể mang lại dòng chảy tốt hơn".'),
+('numerology', 'vi', 'Thần số học', 'Luận giải tính cách và xu hướng vận mệnh dựa trên các con số từ ngày sinh và tên.', 'Phân tích tính cách, xem hợp tuổi, bước ngoặt cuộc đời', 'Ngày sinh, họ tên (không bắt buộc)', 'Chỉ cần nắm cách tính là ai cũng có thể sử dụng. Hãy tra ý nghĩa từng con số trong từ điển khi luận giải.'),
+('nine_star_ki', 'vi', 'Cửu tinh khí học', 'Xếp loại theo 9 ngôi sao dựa trên năm tháng sinh để luận giải vận khí theo hướng và thời điểm.', 'Thời điểm chuyển nhà, hướng tốt xấu, vận niên', 'Ngày sinh', 'Nên truyền đạt theo hướng "hướng và thời điểm này có xu hướng ra sao" để khách hàng dễ hiểu.'),
+('name_reading', 'vi', 'Xem tên (họ tên học)', 'Luận giải tính cách và xu hướng vận mệnh dựa trên số nét của họ tên.', 'Tư vấn đổi tên, đặt tên, phân tích tính cách', 'Họ tên đầy đủ', 'Có nhiều trường phái đếm nét khác nhau, nên chọn một phương pháp và áp dụng nhất quán.'),
+('shuku_astrology', 'vi', 'Chiêm tinh Shukuyo (Nhị thập bát tú)', 'Luận giải sự hợp nhau và duyên phận định mệnh dựa trên vị trí mặt trăng vào ngày sinh.', 'Xem hợp tuổi, tương hợp trong quan hệ, tư vấn tình duyên - hôn nhân', 'Ngày sinh', 'Nên lập sẵn bảng các cặp tổ hợp sao để việc luận giải diễn ra thuận lợi hơn.'),
+('oracle_card', 'vi', 'Bài Oracle', 'Nhận thông điệp nhẹ nhàng từ các lá bài mang hình ảnh thiên thần, thiên nhiên...', 'Chăm sóc tinh thần, nhận thức hàng ngày, thông điệp tích cực', 'Nội dung muốn hỏi (thường không cần ngày sinh)', 'Ngôn từ trên bài thường nhẹ nhàng hơn Tarot, phù hợp cho người mới. Hãy chọn lời lẽ mang lại cảm giác an tâm.')
+on conflict do nothing;
+
+insert into divination_methods (code, language, name, description, suitable_for, required_inputs, beginner_guide) values
+('western_astrology', 'en', 'Western Astrology', 'Reads personality tendencies and life themes based on planetary positions at the moment of birth.', 'Personality analysis, love tendencies, yearly fortune, compatibility', 'Birth date, ideally birth time and birth place', 'Even without an exact birth time, general tendencies can be read from the birth date alone. Starting with a sun-sign personality reading is a good first step.'),
+('tarot', 'en', 'Tarot Cards', 'Uses 78 cards to offer hints about the current situation and near future.', 'Direction of a relationship, timing of decisions, the other person''s feelings', 'The topic to explore (birth date is often not needed)', 'Starting with a simple one-card draw is beginner-friendly. Avoid absolute statements — frame it as a hint for awareness.'),
+('eastern_astrology', 'en', 'Eastern Astrology', 'Reads the flow of fortune based on the zodiac cycle and five-elements theory from Eastern thought.', 'General fortune, yearly fortune, relationship connections', 'Full birth date (year, month, day)', 'Looking up the meaning of the zodiac sign and five elements while writing helps make the reading more convincing.'),
+('four_pillars', 'en', 'Four Pillars of Destiny', 'Breaks the birth date and time into four pillars to give a detailed reading of personality and fortune.', 'General fortune, career, timing of marriage', 'Birth date and time (as precise as possible)', 'Using a dedicated chart-generation tool is recommended. Start by practicing personality readings based on the five-elements balance.'),
+('feng_shui', 'en', 'Feng Shui', 'The idea of improving fortune by adjusting the flow of energy in one''s home and environment.', 'Living space consultations, timing for rearranging a home, direction concerns', 'The topic to explore, and if possible a floor plan or facing direction', 'Instead of saying "you must do this," phrase it as "arranging this way may bring a better flow."'),
+('numerology', 'en', 'Numerology', 'Reads personality and destiny tendencies based on numbers derived from birth date and name.', 'Personality analysis, compatibility, life turning points', 'Birth date, full name (optional)', 'Anyone can use this once they learn the calculation method. Look up the meaning of each number in a dictionary while reading.'),
+('nine_star_ki', 'en', 'Nine Star Ki', 'Assigns one of nine stars based on birth year and month to read fortune by direction and timing.', 'Timing for moving house, favorable/unfavorable directions, yearly fortune', 'Birth date', 'Framing it as "this direction and timing tends to bring X" makes the reading easy for clients to understand.'),
+('name_reading', 'en', 'Name Reading (Seimei Handan)', 'Reads personality and fortune tendencies based on the stroke count of a person''s name.', 'Renaming or naming consultations, personality analysis', 'Full name', 'There are several schools of stroke-counting, so pick one method and apply it consistently.'),
+('shuku_astrology', 'en', 'Shukuyo Astrology (Lunar Mansions)', 'Reads compatibility and destined connections based on the moon''s position on the birth date.', 'Compatibility readings, relationship affinity, love and marriage consultations', 'Birth date', 'Preparing a reference table of lunar-mansion combinations in advance makes readings go more smoothly.'),
+('oracle_card', 'en', 'Oracle Cards', 'Receives gentle messages from cards themed around angels, nature, and similar motifs.', 'Emotional care, everyday insights, uplifting messages', 'The topic to explore (birth date is often not needed)', 'Wording tends to be softer than Tarot, making it beginner-friendly. Focus on reassuring word choices.')
+on conflict do nothing;
+
+insert into divination_methods (code, language, name, description, suitable_for, required_inputs, beginner_guide) values
+('western_astrology', 'zh', '西洋占星术', '根据出生瞬间的行星位置，解读性格倾向与人生主题的占术。', '性格分析、恋爱倾向、年运、相性诊断', '出生日期，最好有出生时间和出生地', '即使不知道准确的出生时间，仅凭出生日期也能解读大致倾向。建议先从太阳星座的性格分析开始。'),
+('tarot', 'zh', '塔罗牌', '使用78张牌，解读当前状况与近期未来的提示的占术。', '恋爱走向、决断时机、对方的心意', '咨询内容（通常不需要出生日期）', '建议从单张牌的"一张占卜"开始。不要做断定性表达，应作为觉察的契机来传达。'),
+('eastern_astrology', 'zh', '东方占星术', '基于干支、五行等东方思想体系，解读运势流转的占术。', '总运、年运、人际关系的缘分', '出生年月日', '一边查阅干支和五行的含义辞典一边解读，能写出更有说服力的解读文。'),
+('four_pillars', 'zh', '四柱推命', '将出生年月日时分解为四柱，从命式详细解读性格与运势的占术。', '总运、事业运、结婚时机', '出生年月日时（尽量准确）', '建议使用专用工具制作命式。先从五行平衡出发练习性格倾向的解读。'),
+('feng_shui', 'zh', '风水', '通过调整居所与环境的能量流动来提升运势的理念。', '居住环境咨询、搬家/调整布局的时机、方位方面的烦恼', '咨询内容，如可能请提供户型或方位信息', '不要说"必须这样做"，而应表达为"调整之后有望带来更好的运势流动"。'),
+('numerology', 'zh', '数秘术', '基于出生日期和姓名推导出的数字，解读性格与命运倾向的占术。', '性格分析、相性诊断、人生转折点', '出生日期、姓名（可选）', '只要掌握计算方法，任何人都容易上手。解读时可查阅数字含义辞典。'),
+('nine_star_ki', 'zh', '九星气学', '根据出生年月归类为九颗星，解读方位与时期运势的占术。', '搬家时机、方位吉凶、年运', '出生日期', '以"这个方位和时期有怎样的倾向"的角度来表达，客户会更容易理解。'),
+('name_reading', 'zh', '姓名判断', '根据姓名笔画数解读性格与运势倾向的占术。', '改名/取名咨询、性格分析', '姓名（全名）', '笔画计算方法有多个流派，建议固定使用一种方法保持一致性。'),
+('shuku_astrology', 'zh', '宿曜占星术', '根据出生当天的月亮位置（宿），解读相性与命定缘分的占术。', '相性诊断、人际关系相性、恋爱结婚咨询', '出生日期', '预先整理好宿的组合相性对照表，解读会更加顺畅。'),
+('oracle_card', 'zh', '神谕卡（Oracle Card）', '从以天使、自然等为主题的卡牌中获得温和讯息的占术。', '心灵关怀、日常的觉察、积极正向的讯息', '咨询内容（通常不需要出生日期）', '比塔罗牌措辞更柔和，新手也容易上手。请注意选择让人安心的用词。')
+on conflict do nothing;
